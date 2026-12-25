@@ -1,11 +1,17 @@
 # Fazenda Blackstone - download
 
-Windows 64 bits. Baixe as 3 partes da [release v1.0.0](https://github.com/armandobretas/fazenda-blackstone-download/releases/tag/v1.0.0) na mesma pasta e junte no Prompt de Comando:
+Windows 10/11 64 bits.
 
-```
-copy /b FazendaBlackstone-1.0.0.zip.001+FazendaBlackstone-1.0.0.zip.002+FazendaBlackstone-1.0.0.zip.003 FazendaBlackstone-1.0.0.zip
-```
+**[Baixar o jogo (zip único, 4,18 GiB)](https://fazenda-blackstone-site.bretas-dev.workers.dev/baixar/FazendaBlackstone-1.0.0.zip)**
 
-Depois extraia o zip.
+## Antes de jogar
 
-SHA-256 do zip completo: `42165dde0ae2a11fa7e93ae723a8a33a19b894be956cc0b85a6215ac6dc7b75d`
+- Cerca de 10 GB livres.
+- Extraia o zip inteiro antes de abrir `Fazenda Blackstone.exe`.
+- Não abriu? Instale o [Visual C++ da Microsoft](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+- Se o Windows avisar que não reconhece o aplicativo, clique em "Mais informações" e em "Executar assim mesmo".
+- O download caiu? Clique em "Retomar" no navegador.
+
+SHA-256 do zip: `42165dde0ae2a11fa7e93ae723a8a33a19b894be956cc0b85a6215ac6dc7b75d`
+
+Os arquivos `.001`, `.002` e `.003` da release são as partes que o link acima junta. Não é preciso baixá-los.
