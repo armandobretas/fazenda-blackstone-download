@@ -2,7 +2,7 @@
 
 Windows 10/11 64 bits.
 
-**[Baixar o jogo (zip único, 4,18 GiB)](https://fazenda-blackstone-site.bretas-dev.workers.dev/baixar/FazendaBlackstone-1.0.0.zip)**
+**[Baixar o jogo (zip único, 4,18 GiB)](https://fazenda-blackstone-site.bretas-dev.workers.dev/baixar/FazendaBlackstone-1.0.2.zip)**
 
 ## Antes de jogar
 
@@ -12,6 +12,6 @@ Windows 10/11 64 bits.
 - Se o Windows avisar que não reconhece o aplicativo, clique em "Mais informações" e em "Executar assim mesmo".
 - O download caiu? Clique em "Retomar" no navegador.
 
-SHA-256 do zip: `42165dde0ae2a11fa7e93ae723a8a33a19b894be956cc0b85a6215ac6dc7b75d`
+SHA-256 do zip: `0b049b4ed2ded7270a62adf7fbdf60f6d3bb56d23455855414e7e98dc2dfe915`
 
 Os arquivos `.001`, `.002` e `.003` da release são as partes que o link acima junta. Não é preciso baixá-los.
